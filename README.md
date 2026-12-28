@@ -1,6 +1,5 @@
 # Acquisition shortcuts in chest X-ray TB classification
 
-**UET Lahore — Semester-5 research project.**
 
 Deep models for tuberculosis (TB) detection from chest X-rays can learn to read
 the **acquisition site** (which hospital/scanner produced the image) instead of
