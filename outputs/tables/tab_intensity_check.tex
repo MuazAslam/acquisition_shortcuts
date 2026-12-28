@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{Brightness-only separability on the 200 test images after each preprocessing (AUC as max(AUC,1-AUC); score = mean intensity of the 512$\times$512 image, p50 = median). NOTE: after HM the 8-bit source-A images collapse to a near-constant mean (SD(mean) A $\approx$ 0.001), so the mean-based AUCs in column A are a discretization artifact, not a brightness difference -- the per-source means converge (see mean A / mean B) and the intensity histograms overlap (Fig.).}
+\label{tab:intensity}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+method & mean A & mean B & SD(mean) A & SD(mean) B & AUC src (mean) & AUC src (p50) & AUC TBvsN in A & AUC TBvsN in B \\
+\midrule
+raw & 0.626 & 0.639 & 0.0637 & 0.2246 & 0.647 & 0.65 & 0.674 & 0.771 \\
+hm & 0.636 & 0.653 & 0.0008 & 0.0378 & 0.805 & 0.703 & 0.741 & 0.683 \\
+clahe & 0.578 & 0.649 & 0.0476 & 0.1944 & 0.581 & 0.533 & 0.694 & 0.766 \\
+\bottomrule
+\end{tabular}
+\end{table}

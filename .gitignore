@@ -1,0 +1,17 @@
+# --- Raw datasets: too large for git (~12 GB). See data/README.md ---
+/data/*
+!/data/README.md
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Regenerable evaluation cache (hm reference, bootstrap) ---
+outputs/cache/
+
+# --- Editor / OS / tooling ---
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db

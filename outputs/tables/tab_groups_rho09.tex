@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering
+\caption{Per-group behaviour at rho 0.9 (Youden threshold from the aligned split). worst-group acc = mean over the 3 seeds of each seed's lowest group accuracy; it is below the minimum of the per-group mean accuracies because the seeds' worst groups need not coincide.}
+\label{tab:groups}
+\begin{tabular}{lrrrrr}
+\toprule
+condition & sens A-TB & sens B-TB & spec B-Normal & spec A-Normal & worst-group acc \\
+\midrule
+none & 0.993 & 0.193 & 1.000 & 0.333 & 0.167 \\
+HM & 1.000 & 0.167 & 1.000 & 0.407 & 0.167 \\
+CLAHE & 0.993 & 0.187 & 0.993 & 0.353 & 0.160 \\
+\bottomrule
+\end{tabular}
+\end{table}

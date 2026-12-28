@@ -1,0 +1,4 @@
+condition,gap increase 0.5->0.9,upper < 0.05,verdict
+none,"0.848 [0.77, 0.92]",no,did NOT remove reliance
+HM,"0.793 [0.72, 0.86]",no,did NOT remove reliance
+CLAHE,"0.808 [0.73, 0.88]",no,did NOT remove reliance

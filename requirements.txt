@@ -1,0 +1,11 @@
+# Evaluation / analysis environment (Stage 4 + intensity check).
+# Pinned to the versions these results were produced with.
+# NOTE: opencv upgrades numpy; install numpy FIRST (or together) to keep 1.26.x.
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+pandas==2.2.2
+scikit-learn==1.5.1
+scipy==1.13.1
+matplotlib==3.9.2
+numba==0.60.0
+nbformat==5.10.4
